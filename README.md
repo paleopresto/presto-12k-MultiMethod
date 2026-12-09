@@ -43,9 +43,9 @@
 
 ## Outputs
 
-- **Visualization:** https://daveedge1.github.io/presto-Temp12k_Composites/
-- **Releases:** https://github.com/DaveEdge1/presto-Temp12k_Composites/releases
-- **Template source:** https://github.com/DaveEdge1/presto-Temp12k_Composites
+- **Visualization:** https://paleopresto.github.io/presto-12k-MultiMethod/
+- **Releases:** https://github.com/paleopresto/presto-12k-MultiMethod/releases
+- **Template source:** https://github.com/paleopresto/presto-12k-MultiMethod
 
 ## Workflows
 
