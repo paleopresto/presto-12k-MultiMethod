@@ -39,7 +39,7 @@ RUN chmod +x /app/entrypoint.sh
 
 # CI mounts at runtime:
 #   /proxies/lipd_legacy.pkl     (RO)  proxy data from lipdverse
-#   /app/config/user_config.yml  (RO)  overwritten per run by PReSto
+#   /app/config/user_config.yml  (RO)  overwritten per run by Presto
 #   /results                     (RW)  outputs land here
 ENV LIPD_PICKLE=/proxies/lipd_legacy.pkl \
     PRESTO_CONFIG=/app/config/user_config.yml \

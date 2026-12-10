@@ -1,6 +1,6 @@
 # Temperature 12k Composites -- user configuration.
 #
-# Overwritten by the PReSto server on submission with the user's chosen
+# Overwritten by the Presto server on submission with the user's chosen
 # parameters; the values here are the defaults for manual / CI runs.
 #
 # By default ALL FIVE methods run and are pooled into the multi-method

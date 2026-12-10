@@ -95,7 +95,7 @@ jobs:
           # Snapshot the inputs that produced this reconstruction so the
           # release is self-describing.
           cp config/user_config.yml ./bundle/inputs/user_config.yml
-          # query_params.json is committed by the PReSto server but absent on
+          # query_params.json is committed by the Presto server but absent on
           # manual workflow_dispatch runs -- snapshot it only if present
           # (|| true so the missing-file case doesn't trip `set -e`).
           [ -f query_params.json ] && cp query_params.json ./bundle/inputs/query_params.json || true

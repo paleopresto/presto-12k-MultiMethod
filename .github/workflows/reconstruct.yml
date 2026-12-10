@@ -6,7 +6,7 @@
 #   combine       — pools the per-method ensembles into the multi-method consensus,
 #                   writes NetCDF + figures, commits results.
 #
-# Triggered automatically when PReSto commits `query_params.json`, or manually
+# Triggered automatically when Presto commits `query_params.json`, or manually
 # via the Actions tab (workflow_dispatch). The final `reconstruction-<run_id>`
 # artifact + the `Reconstruction` workflow name are what visualize.yml,
 # release-recon.yml and update-readme.yml key off (don't rename them).
@@ -16,7 +16,7 @@ name: Reconstruction
 on:
   push:
     paths:
-      - 'query_params.json'   # PReSto commits this LAST so all files are present
+      - 'query_params.json'   # Presto commits this LAST so all files are present
   workflow_dispatch:
     inputs:
       unique_id:
